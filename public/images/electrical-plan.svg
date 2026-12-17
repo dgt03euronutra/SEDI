@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" fill="none">
+  <rect width="900" height="440" rx="10" fill="#FAFBF8"/>
+  <rect x="26" y="24" width="848" height="392" rx="4" stroke="#AEB9AE" stroke-width="2"/>
+  <path d="M52 73h796M52 363h796" stroke="#D8DED6" stroke-width="2"/>
+  <text x="54" y="55" fill="#65766A" font-family="monospace" font-size="15">SEDI · ESQUEMA DE CONTROL · ADVENION</text>
+  <text x="726" y="394" fill="#65766A" font-family="monospace" font-size="13">PLANO GENÉRICO</text>
+  <rect x="78" y="131" width="160" height="172" rx="5" fill="#F0F3ED" stroke="#829185" stroke-width="3"/>
+  <text x="110" y="157" fill="#53665A" font-family="monospace" font-size="16">PLC · X1</text>
+  <path d="M105 181h106m-106 28h106m-106 28h106m-106 28h106" stroke="#A6B1A5" stroke-width="3"/>
+  <circle cx="119" cy="181" r="6" fill="#78946F"/><circle cx="119" cy="209" r="6" fill="#C5A65A"/>
+  <path d="M239 181h109v-47h105m-214 75h109v32h105m-214 25h140v31h70" stroke="#76906F" stroke-width="4"/>
+  <rect x="451" y="108" width="134" height="52" rx="4" fill="#EDF2EA" stroke="#718373" stroke-width="3"/>
+  <text x="470" y="140" fill="#4F6254" font-family="monospace" font-size="15">SEN-01</text>
+  <rect x="451" y="230" width="134" height="52" rx="4" fill="#EDF2EA" stroke="#718373" stroke-width="3"/>
+  <text x="476" y="262" fill="#4F6254" font-family="monospace" font-size="15">MOT-01</text>
+  <rect x="696" y="156" width="96" height="108" rx="4" fill="#F5F1E8" stroke="#9A8964" stroke-width="3"/>
+  <text x="717" y="194" fill="#71613F" font-family="monospace" font-size="14">CAMPO</text>
+  <path d="M585 134h111m-111 122h111" stroke="#76906F" stroke-width="4"/>
+  <circle cx="390" cy="134" r="18" fill="#FAE5DC" stroke="#C3654B" stroke-width="4"/>
+  <path d="M390 122v14m0 7v1" stroke="#B6533C" stroke-width="3" stroke-linecap="round"/>
+  <text x="312" y="91" fill="#B6533C" font-family="monospace" font-size="12">PUNTO DE FOCO</text>
+  <path d="M390 108v-8h-72" stroke="#C3654B" stroke-width="2"/>
+</svg>
